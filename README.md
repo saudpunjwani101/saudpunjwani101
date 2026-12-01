@@ -1,6 +1,6 @@
 ### Hey yo 👋 I'm Saud Punjwani.
 
-### I'm open for new opportunities as Frontend Lead (React), FullStack (React / Node). Currently based in Houston, Tx. For full profile checkout the linkedin link below
+### Helping vibe coded apps to actually work and scale. I'm based in Houston, TX. For full profile checkout the linkedin link below
 
 <ul>
   <li>Building SaaS for 10 years</li>
